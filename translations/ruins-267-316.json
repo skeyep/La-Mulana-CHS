@@ -302,7 +302,7 @@
         {
           "stable_key": "data/language/script_code.dat::block:0270::s4",
           "source_segment_index": 4,
-          "zh": "向仅有的１件遗落之物屈膝的勇气。",
+          "zh": "向唯一１件从罐中掉出的物品屈膝的勇气。",
           "source_token_offset": 40,
           "source_tokens_sha256": "cf943c2b746fb0a780c9209009ec6cd29220c9beaef0563856eeb4fccdc3a20f",
           "source_kind": "glyph_run"

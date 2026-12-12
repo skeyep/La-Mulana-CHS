@@ -1996,7 +1996,7 @@
       "resource_id": "data/language/script_code.dat::block:0270",
       "block_index": 270,
       "source_segment_index": 4,
-      "zh": "向仅有的１件遗落之物屈膝的勇气。",
+      "zh": "向唯一１件从罐中掉出的物品屈膝的勇气。",
       "units": [
         {
           "character": "向",
@@ -2004,18 +2004,13 @@
           "route": "phonetic"
         },
         {
-          "character": "仅",
-          "reading": "jin3",
+          "character": "唯",
+          "reading": "wei2",
           "route": "phonetic"
         },
         {
-          "character": "有",
-          "reading": "you3",
-          "route": "phonetic"
-        },
-        {
-          "character": "的",
-          "reading": "de5",
+          "character": "一",
+          "reading": "yi1",
           "route": "phonetic"
         },
         {
@@ -2029,23 +2024,43 @@
           "route": "phonetic"
         },
         {
-          "character": "遗",
-          "reading": "yi2",
+          "character": "从",
+          "reading": "cong2",
           "route": "phonetic"
         },
         {
-          "character": "落",
-          "reading": "luo4",
+          "character": "罐",
+          "reading": "guan4",
           "route": "phonetic"
         },
         {
-          "character": "之",
-          "reading": "zhi1",
+          "character": "中",
+          "reading": "zhong1",
+          "route": "phonetic"
+        },
+        {
+          "character": "掉",
+          "reading": "diao4",
+          "route": "phonetic"
+        },
+        {
+          "character": "出",
+          "reading": "chu1",
+          "route": "phonetic"
+        },
+        {
+          "character": "的",
+          "reading": "de5",
           "route": "phonetic"
         },
         {
           "character": "物",
           "reading": "wu4",
+          "route": "phonetic"
+        },
+        {
+          "character": "品",
+          "reading": "pin3",
           "route": "phonetic"
         },
         {
