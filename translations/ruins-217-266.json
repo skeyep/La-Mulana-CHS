@@ -2560,7 +2560,7 @@
         {
           "stable_key": "data/language/script_code.dat::block:0265::s0",
           "source_segment_index": 0,
-          "zh": "须在１个消失之前，让全部都消失。",
+          "zh": "在某个东西沉下去之前，让其余的都开始下沉。",
           "source_token_offset": 0,
           "source_tokens_sha256": "e3db058908cded5436997f81e4d0cd35773c2cbcd6ed190c8577c9e4537047fe",
           "source_kind": "glyph_run"

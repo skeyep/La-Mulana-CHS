@@ -12905,22 +12905,17 @@
       "resource_id": "data/language/script_code.dat::block:0265",
       "block_index": 265,
       "source_segment_index": 0,
-      "zh": "须在１个消失之前，让全部都消失。",
+      "zh": "在某个东西沉下去之前，让其余的都开始下沉。",
       "units": [
-        {
-          "character": "须",
-          "reading": "xu1",
-          "route": "phonetic"
-        },
         {
           "character": "在",
           "reading": "zai4",
           "route": "phonetic"
         },
         {
-          "character": "１",
-          "reading": null,
-          "route": "literal"
+          "character": "某",
+          "reading": "mou3",
+          "route": "phonetic"
         },
         {
           "character": "个",
@@ -12928,13 +12923,28 @@
           "route": "phonetic"
         },
         {
-          "character": "消",
-          "reading": "xiao1",
+          "character": "东",
+          "reading": "dong1",
           "route": "phonetic"
         },
         {
-          "character": "失",
-          "reading": "shi1",
+          "character": "西",
+          "reading": "xi5",
+          "route": "phonetic"
+        },
+        {
+          "character": "沉",
+          "reading": "chen2",
+          "route": "phonetic"
+        },
+        {
+          "character": "下",
+          "reading": "xia4",
+          "route": "phonetic"
+        },
+        {
+          "character": "去",
+          "reading": "qu4",
           "route": "phonetic"
         },
         {
@@ -12958,29 +12968,44 @@
           "route": "phonetic"
         },
         {
-          "character": "全",
-          "reading": "quan2",
-          "route": "source-copy",
-          "source_character": "全"
+          "character": "其",
+          "reading": "qi2",
+          "route": "phonetic"
         },
         {
-          "character": "部",
-          "reading": "bu4",
+          "character": "余",
+          "reading": "yu2",
+          "route": "phonetic"
+        },
+        {
+          "character": "的",
+          "reading": "de5",
           "route": "phonetic"
         },
         {
           "character": "都",
           "reading": "dou1",
+          "route": "source-copy",
+          "source_character": "全"
+        },
+        {
+          "character": "开",
+          "reading": "kai1",
           "route": "phonetic"
         },
         {
-          "character": "消",
-          "reading": "xiao1",
+          "character": "始",
+          "reading": "shi3",
           "route": "phonetic"
         },
         {
-          "character": "失",
-          "reading": "shi1",
+          "character": "下",
+          "reading": "xia4",
+          "route": "phonetic"
+        },
+        {
+          "character": "沉",
+          "reading": "chen2",
           "route": "phonetic"
         },
         {
